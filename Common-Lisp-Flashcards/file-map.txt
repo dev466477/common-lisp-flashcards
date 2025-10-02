@@ -1,0 +1,13 @@
+Common-Lisp-Flashcards/
+├── code.lisp                ; 🧠 Main loader
+├── data/
+│   └── word-data.lisp       ; *cl-word-data* definitions
+├── core/
+│   ├── flashcards.lisp      ; cl-word-info, show-word-info
+│   └── trainer.lisp         ; cl-trainer-session, shuffle-list
+├── ui/
+│   └── menu.lisp            ; welcome-system, CL-Keywords-Picker, etc.
+├── lists/
+│   ├── CL-AKeyword-List.lisp
+│   ├── CL-BKeyword-List.lisp
+│   └── etc...
